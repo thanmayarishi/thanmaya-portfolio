@@ -1,4 +1,4 @@
-# Thanmaya Rishi — Portfolio
+# Thanmaya Rishi : Portfolio
 
 A personal portfolio website built with plain **HTML**, **CSS**, and **JavaScript**—with no build step and no external dependencies.
 
